@@ -8,7 +8,7 @@
 
 <h3 align="left">My Projects:</h3>
 
-- Motorcycle maintenance app with AI receipt scanning **Motowart** — [Live Demo](https://moto-wart.vercel.app/)
+- Motorcycle maintenance app with AI receipt scanning [Motowart](https://github.com/felix-vogele/Moto-Wart) — [Live Demo](https://moto-wart.vercel.app/)
 - Personal website, bilingual DE/EN **CV Website** — [Live Demo](https://felix-vogele.pages.dev)
 - F1 data tracker with REST API & JWT login [ApexTracker](https://github.com/felix-vogele/Apex-Tracker) (team project)
 - Java desktop app for vehicles & customers [IdealCar4You](https://github.com/felix-vogele/IdealCar4You)
