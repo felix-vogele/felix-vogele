@@ -11,8 +11,8 @@
 - Motorcycle maintenance app with AI receipt scanning **Motowart** — [Live Demo](https://moto-wart.vercel.app/)
 - Personal website, bilingual DE/EN **CV Website** — [Live Demo](https://felix-vogele.pages.dev)
 - F1 data tracker with REST API & JWT login [ApexTracker](https://github.com/felix-vogele/Apex-Tracker) (team project)
-- Java desktop app for vehicles & customers [IdealCar4You](https://github.com/felix-vogele/Fahrzeugverwaltung)
-- First HTML project [FC Bayern Fanpage](https://github.com/felix-vogele/FC-Bayern-Webpage) — [Live Demo](https://fcbayern-fanpage.netlify.app) (team project)
+- Java desktop app for vehicles & customers [IdealCar4You](https://github.com/felix-vogele/IdealCar4You)
+- First HTML project [FC Bayern Fanpage](https://github.com/felix-vogele/FC-Bayern-Fanpage) — [Live Demo](https://fcbayern-fanpage.netlify.app) (team project)
 
 ### 🛠️ Languages and Tools
 
